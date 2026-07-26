@@ -22,6 +22,14 @@
 </div>
 </p>
 
+<!-- Top Section: Deployment / Pair Side Link -->
+<h2 align="center" style="font-size: 28px;">🔥 AHMAD MD PAIR SIDE</h2>
+<p align="center">
+  <a href="https://ahmad-md.vercel.app">
+    <img src="https://img.shields.io/badge/🚀_START_AHMAD_MD-ff073a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d0d" alt="AHMAD MD Pair Side"/>
+  </a>
+</p>
+
 <h1 align="center">
   <img src="https://img.shields.io/badge/-✨_AHMAD--MD_INSIGHTS_✨-purple?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0d1117&color=9d4edd&label=&link=https://github.com/AHMAD-MD&link=https://github.com/AHMAD-MD" />
 </h1>
@@ -34,7 +42,6 @@
 ---
 
 <div align="center">
-  <!-- New Profile Picture Image -->
   <img src="https://i.ibb.co/B2Lvxh12/jawadmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
 </div>
 
@@ -47,22 +54,6 @@
 </div>
 
 ---
-
-## 📡 DEPLOYMENT
-
-<p align="center">Deploy your <strong>AHMAD-MD Bot</strong> quickly with the official deployment link below.</p>
-
-<div align="center">
-
-<!-- Section updated: Larger font, "TRY" removed -->
-<h3 style="font-size: 28px;">🔥 AHMAD MD MINI</h3>
-<p align="center">
-  <a href="https://ahmad-md.vercel.app">
-    <img src="https://img.shields.io/badge/🚀_START_AHMAD_MD-ff073a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d0d" alt="AHMAD MD Mini"/>
-  </a>
-</p>
-
-</div>
 
 <hr>
 <p align="center"><i>✨ Keep your bot updated regularly to enjoy the latest features and patches.</i></p>
@@ -98,7 +89,7 @@
 📢 Get updates, fixes, and sneak peeks directly from the official channel.
 </p>
 
-<a href="https://whatsapp.com/channel/0029VatOy2EAzNc2WcShQw1j" target="_blank">
+<a href="https://whatsapp.com/channel/0029Vb8HaRgH5JM63v05741a" target="_blank">
   <img src="https://img.shields.io/badge/JOIN_CHANNEL-NOW-8A2BE2?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=111111" alt="Join WhatsApp Channel"/>
 </a>
 
