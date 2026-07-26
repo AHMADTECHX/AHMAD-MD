@@ -34,7 +34,8 @@
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/JawadTechXD/JawadTechXD/refs/heads/main/khanmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
+  <!-- New Profile Picture Image -->
+  <img src="https://i.ibb.co/B2Lvxh12/jawadmd.jpg" width="300" style="border-radius: 20px; box-shadow: 0 0 20px #00ffff;"/>
 </div>
 
 ***
@@ -53,7 +54,8 @@
 
 <div align="center">
 
-### 🔥 TRY AHMAD MD MINI
+<!-- Section updated: Larger font, "TRY" removed -->
+<h3 style="font-size: 28px;">🔥 AHMAD MD MINI</h3>
 <p align="center">
   <a href="https://ahmad-md.vercel.app">
     <img src="https://img.shields.io/badge/🚀_START_AHMAD_MD-ff073a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d0d" alt="AHMAD MD Mini"/>
